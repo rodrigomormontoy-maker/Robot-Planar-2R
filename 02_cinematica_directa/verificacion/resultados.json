@@ -1,0 +1,12 @@
+{
+  "comprobacion_simbolica": "identidad exacta de producto DH, R.T R y det(R)",
+  "configuraciones_aleatorias": 1000,
+  "semilla": 20261128,
+  "error_max_producto": 5.254292469905057e-16,
+  "error_max_ortogonalidad": 5.075176266521117e-16,
+  "error_max_determinante": 4.440892098500626e-16,
+  "error_max_suma_geometrica": 1.1443916996305594e-16,
+  "a2_si_180_es_distancia_3d_m": 0.17713271860387622,
+  "matlab_ejecutado": false,
+  "nota": "Comprobaciones algebraicas del modelo propuesto; no validacion del prototipo."
+}
